@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Dieta para Definição Muscular</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .profile-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .profile-item {
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .goal-info {
+            background-color: #e8f4fc;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px;
+            text-align: center;
+        }
+        
+        .macros {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .macro-item {
+            background-color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            font-weight: bold;
+        }
+        
+        .protein { border-left: 4px solid #ff6b6b; }
+        .carbs { border-left: 4px solid #4ecdc4; }
+        .fat { border-left: 4px solid #ffd166; }
+        
+        .section-title {
+            background-color: #2a5298;
+            color: white;
+            padding: 15px 20px;
+            margin: 30px 0 15px;
+            border-radius: 5px;
+            font-size: 1.3rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e1e1e1;
+        }
+        
+        th {
+            background-color: #f1f5fd;
+            font-weight: 600;
+        }
+        
+        tr:hover {
+            background-color: #f9fafc;
+        }
+        
+        .substitutions, .tips {
+            background-color: #f9fafc;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px;
+        }
+        
+        .substitutions h3, .tips h3 {
+            margin-bottom: 15px;
+            color: #2a5298;
+        }
+        
+        .category {
+            margin-bottom: 20px;
+        }
+        
+        .category-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1e3c72;
+        }
+        
+        .category-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .item {
+            background-color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        
+        .tips ul {
+            padding-left: 20px;
+        }
+        
+        .tips li {
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .profile-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            th, td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Plano Semanal de Déficit Calórico — Definição Muscular</h1>
+            <div class="profile-info">
+                <div class="profile-item">Homem · 26 anos</div>
+                <div class="profile-item">1,80 m · 85 kg</div>
+                <div class="profile-item">Atividade moderada a intensa</div>
+            </div>
+        </header>
+        
+        <div class="goal-info">
+            <h2>Objetivo: perda de gordura e definição muscular</h2>
+            <div class="macros">
+                <div class="macro-item protein">Proteína: 170g</div>
+                <div class="macro-item carbs">Carboidratos: 280g</div>
+                <div class="macro-item fat">Gorduras: 65g</div>
+            </div>
+            <p style="margin-top: 15px; font-weight: bold;">Calorias diárias: 2.400 kcal</p>
+            <p>Horário de trabalho: 15h às 23h10</p>
+        </div>
+        
+        <div style="padding: 0 20px;">
+            <h2 class="section-title">Cronograma Diário de Refeições</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Horário</th>
+                        <th>Refeição</th>
+                        <th>Exemplo prático</th>
+                        <th>Observações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>9h–10h</td>
+                        <td>Café da manhã</td>
+                        <td>Ovos mexidos + 2 fatias pão integral + 1 banana + Whey protein</td>
+                        <td>Preparação para o dia</td>
+                    </tr>
+                    <tr>
+                        <td>13h–14h</td>
+                        <td>Almoço (pré-trabalho)</td>
+                        <td>Arroz + 100g feijão + 150g frango + salada</td>
+                        <td>Refeição completa antes do trabalho</td>
+                    </tr>
+                    <tr>
+                        <td>17h</td>
+                        <td>Lanche no trabalho</td>
+                        <td>1 iogurte + 1 fruta (maçã/mamão) + 10 castanhas</td>
+                        <td>Fácil de levar e manter saciedade</td>
+                    </tr>
+                    <tr>
+                        <td>21h30</td>
+                        <td>Refeição no trabalho</td>
+                        <td>100g batata-doce + 150g carne magra + legumes</td>
+                        <td>Energia e recuperação muscular</td>
+                    </tr>
+                    <tr>
+                        <td>23h30–00h</td>
+                        <td>Ceia</td>
+                        <td>1 copo leite desnatado + 2 colheres aveia</td>
+                        <td>Saciedade noturna e ajuda na recuperação</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2 class="section-title">Plano Semanal de Refeições</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Proteína principal</th>
+                        <th>Carboidrato principal</th>
+                        <th>Observações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda</td>
+                        <td>Frango grelhado</td>
+                        <td>Arroz integral</td>
+                        <td>Base padrão</td>
+                    </tr>
+                    <tr>
+                        <td>Terça</td>
+                        <td>Tilápia / Atum</td>
+                        <td>Mandioca</td>
+                        <td>Refeição mais leve</td>
+                    </tr>
+                    <tr>
+                        <td>Quarta</td>
+                        <td>Carne vermelha magra</td>
+                        <td>Batata inglesa</td>
+                        <td>Boa para treino intenso</td>
+                    </tr>
+                    <tr>
+                        <td>Quinta</td>
+                        <td>Frango desfiado</td>
+                        <td>Arroz integral</td>
+                        <td>Fácil de marmitar</td>
+                    </tr>
+                    <tr>
+                        <td>Sexta</td>
+                        <td>Peixe / Carne moída</td>
+                        <td>Batata-doce</td>
+                        <td>Digestão leve à noite</td>
+                    </tr>
+                    <tr>
+                        <td>Sábado</td>
+                        <td>Frango / Ovos</td>
+                        <td>Batata-doce</td>
+                        <td>Dia mais tranquilo</td>
+                    </tr>
+                    <tr>
+                        <td>Domingo</td>
+                        <td>Livre e controlado</td>
+                        <td>Livre e controlado</td>
+                        <td>Refeição livre sem exageros</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="substitutions">
+                <h3>Substituições</h3>
+                
+                <div class="category">
+                    <div class="category-title">Proteínas:</div>
+                    <div class="category-items">
+                        <span class="item">Frango</span>
+                        <span class="item">Peixe</span>
+                        <span class="item">Carne vermelha magra</span>
+                        <span class="item">Ovos</span>
+                        <span class="item">Atum</span>
+                        <span class="item">Whey</span>
+                    </div>
+                </div>
+                
+                <div class="category">
+                    <div class="category-title">Carboidratos:</div>
+                    <div class="category-items">
+                        <span class="item">Arroz</span>
+                        <span class="item">Batata</span>
+                        <span class="item">Mandioca</span>
+                        <span class="item">Aveia</span>
+                        <span class="item">Pão integral</span>
+                        <span class="item">Macarrão integral</span>
+                    </div>
+                </div>
+                
+                <div class="category">
+                    <div class="category-title">Gorduras boas:</div>
+                    <div class="category-items">
+                        <span class="item">Azeite</span>
+                        <span class="item">Castanhas</span>
+                        <span class="item">Pasta de amendoim</span>
+                        <span class="item">Abacate</span>
+                    </div>
+                </div>
+                
+                <div class="category">
+                    <div class="category-title">Frutas:</div>
+                    <div class="category-items">
+                        <span class="item">Banana</span>
+                        <span class="item">Maçã</span>
+                        <span class="item">Mamão</span>
+                        <span class="item">Morango</span>
+                        <span class="item">Laranja</span>
+                    </div>
+                </div>
+                
+                <div class="category">
+                    <div class="category-title">Laticínios:</div>
+                    <div class="category-items">
+                        <span class="item">Leite desnatado</span>
+                        <span class="item">Iogurte natural</span>
+                        <span class="item">Iogurte grego zero</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tips">
+                <h3>Dicas</h3>
+                <ul>
+                    <li>Beba pelo menos 3 litros de água por dia</li>
+                    <li>Refeição livre apenas uma vez por semana, com moderação</li>
+                    <li>Se o peso não cair em 2 semanas, reduza 100–200 kcal/dia (carboidratos)</li>
+                    <li>Se perder mais de 1 kg/semana, aumente 100–200 kcal/dia para preservar massa magra</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
